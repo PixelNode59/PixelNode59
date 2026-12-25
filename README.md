@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello, I'm PixelNode59 🔐
 
-<!--
-**PixelNode59/PixelNode59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Contributing to open source
 
-Here are some ideas to get you started:
+I'm a security engineer. Code is poetry. Writing from Baltimore, MD, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- ⚡ Enjoys kayaking and sci-fi movies
+- 🔭 Currently building a weekend experiment
+- 💬 Ask me about CLI design
+
+## Off-screen
+
+- Enjoys film photography and indie games
+- Trying to keep the plants alive
+
+## What I'm up to
+
+- 🧪 Exploring developer tooling
+- 📍 Around Baltimore, MD, USA
+- 📚 Learning Java and Dart
+
+## Daily drivers
+
+- `R`
+- `Python & Django`
+- `Zig`
+- `C`
+- `Perl`
+- `Java & Kotlin`
